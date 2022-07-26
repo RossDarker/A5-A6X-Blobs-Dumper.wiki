@@ -11,7 +11,9 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 	- OpenSSH
 2. **Device Info:**
 - Open up a terminal window
-- cd into where the scripts are: e.g. `cd ~/Downloads/A5-A6X-Blobs-Dumper-master/`
+- cd into where the scripts are: 
+	- e.g.  on macOS: `cd ~/Downloads/A5-A6X-Blobs-Dumper-master/` 
+	- or on Windows: ``cd /c/Users/`whoami`/Downloads/A5-A6X-Blobs-Dumper-master/``
 - Now find the model of your device, connect device to computer, open iTunes, open the tab of your device, and click on the **Serial Number**, until **Model Identifier** or **Product Type** shows up, this is your device model
 - Also note down the iOS version your device is currently on for later
 3. **Downloading Files**
@@ -30,14 +32,14 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 5. **Entering kDFU mode:**
 -	In terminal, run `./enterkdfu <device IP>`
 	-	Again, replacing `<device IP>` with the one you got from your device
--	You will be asked for a password again, the default one is "alpine", remember nothing shows when you type the password but you are still typing it.
+-	You will be asked for a password again, the default one is `alpine`, remember nothing shows when you type the password but you are still typing it.
 -	After a few seconds, your device will reboot into kDFU mode, your screen will look completely black.
 -	Plug your device into the computer already, or re-plug if it's already connected, and wait until iTunes says that it detected a device in Recovery Mode. Now just completely ignore iTunes for the rest of this tutorial, don't touch anything in iTunes, what ever iTunes says, just ignore it.
 6. **Dumping the blobs:**
 -	Go back to your terminal window, and press Control + C on your keyboard.
 -	Now run `./dumpblobs <device model> <ios version>`
 	-	Where device model is your device's model that you got at the start, and iOS version is the version of iOS your device is currently running, for example, if I had an iPhone 4S running iOS 8.4.1, and I wanted to dump the blobs for it, I'd type: `./dumpblobs iPhone4,1 8.4.1`
--	When asked, unplug your device then plug it back in to the computer! This is a very important step, the process will then continue in 10 seconds.
+-	When asked, unplug your device then plug it back in to the computer! This is a very important step, the process will then continue in 16 seconds. The backlight of the device should now be on.
 -	A few moments later, your Blobs will be saved onto your Desktop (~/Desktop)
 -	Don’t lose this file, email it to yourself, upload it to cloud services, burn it to a CD, back it up. Never lose it!
 
@@ -51,8 +53,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 	- To restore, run:
 	`./futurerestore -t blobs.shsh --use-pwndfu --latest-baseband ipsw.ipsw`
 	- If device has no baseband (iPods and WiFi-only iPads), change `--latest-baseband` to `--no-baseband`
-	-	`blobs.shsh` are the blobs you've saved earlier using this method, and IPSW.ipsw is the one that matches the blobs.
+	-	`blobs.shsh` are the blobs you've saved earlier using this method, and `ipsw.ipsw` is the one that matches the blobs.
 	-	Other methods can be used to preseve baseband if it was saved (latest is usually fine though)
 - See [this](https://github.com/futurerestore/futurerestore#4-odysseus-32-bit--64-bit-devices) for further info on futurerestore if needed
 - Finished	
-
