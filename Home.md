@@ -2,6 +2,8 @@
 
 ## Instructions
 
+### **If using Windows, see [this page](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki/Windows-Support) first.** 
+
 Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 
 1. **Preparation:** 
@@ -57,3 +59,4 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 	-	Other methods can be used to preseve baseband if it was saved (latest is usually fine though)
 - See [this](https://github.com/futurerestore/futurerestore#4-odysseus-32-bit--64-bit-devices) for further info on futurerestore if needed
 - Finished	
+
