@@ -15,4 +15,4 @@
 	    PubkeyAcceptedAlgorithms +ssh-rsa
 	    HostkeyAlgorithms +ssh-rsa
 	```
-5. All should be setup now - follow the remaining steps in the [wiki](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki) in the msys shell
+5. All should be setup now - follow the remaining steps from the [Wiki](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki) within the msys shell
