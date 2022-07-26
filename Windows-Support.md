@@ -7,7 +7,7 @@
 	 Make sure to not install the Microsoft Store version of iTunes.
      - Install  [MSYS2](https://www.msys2.org/#installation), follow steps 1 to 4 only. In step 4, untick "Run MSYS2 64-bit now" before clicking Finish.
 2. Run `startshell.cmd` from the file explorer to start a shell
-3. Install OpenSSH and unzip if haven't already, in the msys shell run:
+3. Install 'OpenSSH' and 'unzip' if haven't already, in the msys shell run:
 	 - `pacman -Sy openssh`
 	 - `pacman -Sy unzip`
 4. SSH may fail to connect, and so add these two lines to the file `C:\msys64\etc\ssh\ssh_config` if they are not in there already (edit with Notepad) :
@@ -16,4 +16,3 @@
 	    HostkeyAlgorithms +ssh-rsa
 	```
 5. All should be setup now - follow the remaining steps in the [wiki](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki) in the msys shell
-
