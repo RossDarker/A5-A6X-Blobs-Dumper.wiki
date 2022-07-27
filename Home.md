@@ -11,6 +11,8 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 	- Core Utilities
 	- Core Utilities (/bin)
 	- OpenSSH
+  - Install openSSH on macOS too if needed, with homebrew:
+    `brew install openssh`
 2. **Device Info:**
 - Open up a terminal window
 - cd into where the scripts are: 
