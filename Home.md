@@ -59,6 +59,6 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 	- If device has no baseband (iPods and WiFi-only iPads), change `--latest-baseband` to `--no-baseband`
 	-	`blobs.shsh` are the blobs you've saved earlier using this method, and `ipsw.ipsw` is the one that matches the blobs.
 	-	Other methods can be used to preseve baseband if it was saved (latest is usually fine though)
-- See [this](https://github.com/futurerestore/futurerestore#4-odysseus-32-bit--64-bit-devices) for further info on futurerestore if needed
+- _Even though futurerestore v224 is an old release, the newer futurerestore v194 seems to have a problem with ECID matching on 32-bit devices, so use v224 linked above (v224 is older despite the version number)_
 - Finished	
 
