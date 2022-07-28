@@ -49,7 +49,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 
 
 ## To restore using your saved blobs:
--	Download [futurerestore v194](https://github.com/futurerestore/futurerestore/releases)
+-	Download [futurerestore v224](https://github.com/s0uthwest/futurerestore/releases/tag/224)
 -	On device, enter kDFU by either:
 	- Using kDFU app, repo: https://lukezgd.github.io/repo/
 	- Or follow this tutorial again up to entering kDFU mode, no need to proceed to dumping the blobs
