@@ -48,6 +48,9 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 -	Don’t lose this file, email it to yourself, upload it to cloud services, burn it to a CD, back it up. Never lose it!
 
 
+### [Troubleshooting](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki/Troubleshooting)
+
+
 ## To restore using your saved blobs:
 NOTE: _Even though futurerestore v224 is an old release, the newer futurerestore v194 seems to have a problem with ECID matching on 32-bit devices, so use v224 linked above (v224 is older despite the version number). Alternatively, use [iOS-OTA-Downgrader](https://github.com/LukeZGD/iOS-OTA-Downgrader) with shsh blobs._
 
