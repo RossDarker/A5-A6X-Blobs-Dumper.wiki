@@ -52,7 +52,8 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 
 
 ## To restore using your saved blobs:
-NOTE: _Even though futurerestore v224 is an old release, the newer futurerestore v194 seems to have a problem with ECID matching on 32-bit devices, so use v224 linked above (v224 is older despite the version number). Alternatively, use [iOS-OTA-Downgrader](https://github.com/LukeZGD/iOS-OTA-Downgrader) with shsh blobs._
+NOTE: _Even though futurerestore v224 is an old release, the newer futurerestore v194 seems to have a problem with ECID matching on 32-bit devices, so use v224 linked above (v224 is older despite the version number). The Windows version of futurerestore here is compiled without libipatcher, so you'll have to restore using macOS, or in a macOS VM. Alternatively, use [iOS-OTA-Downgrader](https://github.com/LukeZGD/iOS-OTA-Downgrader) with shsh blobs._ 
+
 
 -	Download [futurerestore v224](https://github.com/s0uthwest/futurerestore/releases/tag/224)
 -	On device, enter kDFU by either:
