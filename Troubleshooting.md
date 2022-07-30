@@ -41,6 +41,18 @@ Host <IP address>
 - ssh should now work, on Windows, see [this page](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki/Windows-Support)
 
 ---
+###  `./enterkdfu` :
+
+```
+IF YOUR DEVICE DID NOT TURN OFF, INSTALL "Core Utilities" AND "Core Utilities (/bin)" AND "OpenSSH" FROM CYDIA AND THEN RUN "./enterkdfu" AGAIN
+```
+Observation: device doesn't turn off when expected, and you have already installed these three packages
+   
+
+ - If you're on iOS 7.1.x, you'll need to update to the latest Pangu untether (v0.3) to enable tfp0 in order to enter kDFU mode:
+	 - Download the deb package for this [here](http://apt.saurik.com/debs/io.pangu.axe7_0.3_iphoneos-arm.deb)
+	 - Install on the device using iFile/Filza/Terminal or any other way to install deb packages
+ ---
 
 ### ` ./dumpblobs`:
 
