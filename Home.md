@@ -48,7 +48,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 -	Don’t lose this file, email it to yourself, upload it to cloud services, burn it to a CD, back it up. Never lose it!
 
 
-### [Troubleshooting](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki/Troubleshooting)
+### Problems? See [Troubleshooting](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki/Troubleshooting)
 
 
 ## To restore using your saved blobs:
