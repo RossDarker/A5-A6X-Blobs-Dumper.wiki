@@ -38,7 +38,7 @@ Host <IP address>
 	HostkeyAlgorithms +ssh-dss
 ```
 - replacing `<IP address>` with the one of your iOS device
-- ssh should now work, on Windows, see [this page](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki/Windows-Support)
+- ssh should now work. For Windows, see [this page](https://github.com/RossDarker/A5-A6X-Blobs-Dumper/wiki/Windows-Support)
 
 ---
 ###  `./enterkdfu` :
