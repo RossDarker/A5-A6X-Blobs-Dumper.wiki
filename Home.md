@@ -17,7 +17,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 - Open up a terminal window
 - cd into where the scripts are: 
 	- e.g.  on macOS: `cd ~/Downloads/A5-A6X-Blobs-Dumper-master/` 
-	- or on Windows: ``cd /c/Users/`whoami`/Downloads/A5-A6X-Blobs-Dumper-master/``
+	- or on Windows: ``cd "/c/Users/`whoami`/Downloads/A5-A6X-Blobs-Dumper-master/"``
 - Now find the model of your device, connect device to computer, open iTunes, open the tab of your device, and click on the **Serial Number**, until **Model Identifier** or **Product Type** shows up, this is your device model
 - Also note down the iOS version your device is currently on for later
 3. **Downloading Files**
