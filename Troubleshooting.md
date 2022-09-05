@@ -75,7 +75,6 @@ Did NOT succeed. First try running ./dumpblobs again (entering kDFU again if nee
 - If the issue persists, inspect the `Downloads/blobs/odysseus-0.999.0` folder
 - Enter the folder corresponding to your platform: macos/win
 - If `myblob.dump` exists but is zero bytes, something has gone wrong. This happens on Windows for certain configurations:
-	- Submit a log of the shell along with your Windows version and I'll investigate
 	 - While running this natively in Windows would be ideal, a workaround solution [that has worked](https://www.reddit.com/r/LegacyJailbreak/comments/w1a4bt/comment/igr6erg/?utm_source=share&utm_medium=web2x&context=3) for some Windows users has been to run a macOS VM, making sure to pass through the USB correctly.
 	- The macOS version has been out since April 2019 and used over and over with lots of success
 	 
