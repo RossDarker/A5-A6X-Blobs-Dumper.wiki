@@ -1,7 +1,7 @@
 
 # Pre-instructions for Windows Users
 
-_NOTE: Windows support is experimental, and some iOS device configurations seem to just not be supported during the very last `./dumpblobs` stage. There is no harm in attempting, but using this on Windows is not recommended._
+NOTE: _Windows support is experimental, and some iOS device configurations seem to just not be supported during the very last `./dumpblobs` stage. There is no harm in attempting, but using this on Windows is not recommended._
 
 1. 
    Make sure to install these prerequisites first:
