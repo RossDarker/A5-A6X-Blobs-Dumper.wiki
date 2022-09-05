@@ -1,6 +1,8 @@
 
 # Pre-instructions for Windows Users
 
+_NOTE: Windows support is experimental, and some iOS device configurations seem to just not be supported during the very last `./dumpblobs` stage. There is no harm in attempting, but using this on Windows is not recommended._
+
 1. 
    Make sure to install these prerequisites first:
      - Install  [iTunes 12.6.5](https://secure-appldnld.apple.com/itunes12/091-87819-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A6/iTunes64Setup.exe).
