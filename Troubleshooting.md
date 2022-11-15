@@ -1,4 +1,5 @@
 
+
 # Troubleshooting
 
 ###  `./prepare` :
@@ -10,8 +11,10 @@ iOS * does not exist for *!
    
 
  - Check internet connection
- - Ensure `curl` works
- - If using older Mac OS X, you may need to find a different source for curl, such as MacPorts rather than homebrew.
+ - You may need to update curl with Homebrew/MacPorts if you are using an older version of Mac OS X:
+	 - See [Installing MacPorts](https://www.macports.org/install.php) 
+	 - Install a newer version of curl: `sudo port install curl`
+
  ---
 
 ###  `./patchipsw` :
