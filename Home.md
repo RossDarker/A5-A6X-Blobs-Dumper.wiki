@@ -38,7 +38,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 	-	Again, replacing `<device IP>` with the one you got from your device
 -	You will be asked for a password again, the default one is `alpine`, remember nothing shows when you type the password but you are still typing it.
 -	After a few seconds, your device will reboot into kDFU mode, your screen will look completely black.
--	Plug your device into the computer already, or re-plug if it's already connected, and wait until iTunes says that it detected a device in Recovery Mode. Now just completely ignore iTunes for the rest of this tutorial, don't touch anything in iTunes, what ever iTunes says, just ignore it.
+-	Plug your device into the computer, or re-plug if it's already connected, and wait until iTunes says that it detected a device in Recovery Mode. Now just completely ignore iTunes for the rest of this tutorial, don't touch anything in iTunes, what ever iTunes says, just ignore it.
 6. **Dumping the blobs:**
 -	Go back to your terminal window, and press Control + C on your keyboard.
 -	Now run `./dumpblobs <device model> <ios version>`
