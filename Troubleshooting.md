@@ -5,9 +5,9 @@
 ###  `./prepare` :
 
 ```
-iOS * does not exist for *!
+Could not get firmware file.
 ```
-   This either occurs if the firmware file cannot be downloaded, or the version truly doesn't exist
+   This either occurs if the firmware file cannot be downloaded
    
 
  - Check internet connection
@@ -47,9 +47,9 @@ Host <IP address>
 ###  `./enterkdfu` :
 
 ```
-IF YOUR DEVICE DID NOT TURN OFF, INSTALL "Core Utilities" AND "Core Utilities (/bin)" AND "OpenSSH" FROM CYDIA AND THEN RUN "./enterkdfu" AGAIN
+IF YOUR DEVICE DID NOT TURN OFF, SEE TROUBLESHOOTING
 ```
-Observation: device doesn't turn off when expected, and you have already installed these three packages
+Observation: device doesn't turn off when expected.
    
 
  - If you're on iOS 7.1.x, you'll need to update to the latest Pangu untether (v0.3) to enable tfp0 in order to enter kDFU mode:
