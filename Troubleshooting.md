@@ -7,7 +7,7 @@
 ```
 Could not get firmware file.
 ```
-   This either occurs if the firmware file cannot be downloaded
+   This occurs if the firmware file cannot be downloaded
    
 
  - Check internet connection
