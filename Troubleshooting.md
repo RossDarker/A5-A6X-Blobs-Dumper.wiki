@@ -5,9 +5,9 @@
 ###  `./prepare` :
 
 ```
-Could not get firmware file.
+Could not connect to Github or IPSW.me - See Troubleshooting
 ```
-   This occurs if the firmware file cannot be downloaded
+   This usually occurs if curl cannot establish a secure connection to one of these sites
    
 
  - Check internet connection
