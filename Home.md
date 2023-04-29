@@ -18,7 +18,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 - cd into where the scripts are: 
 	- e.g.  on macOS: `cd ~/Downloads/A5-A6X-Blobs-Dumper-master/` 
 	- or on Windows: ``cd "/c/Users/`whoami`/Downloads/A5-A6X-Blobs-Dumper-master/"``
-- Now find the model of your device, connect device to computer, open iTunes/Finder, open the tab of your device, and click on the **Serial Number**, until **Model Identifier** or **Product Type** shows up, this is your device model
+- Now find the model of your device: connect device to computer, open iTunes/Finder, open the tab of your device, and click on the **Serial Number**, until **Model Identifier** or **Product Type** shows up, this is your device model
 - Also note down the iOS version your device is currently on for later
 3. **Downloading Files**
 - In terminal, run `./prepare <device model> <ios version>`
@@ -30,7 +30,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 -	In terminal, run `./patchipsw <device model> <device IP>`
 	-	Your device model is still the same one you saw in iTunes, and you can find your device's IP by going into Settings on the device. In Settings, open the Wi-Fi tab, and click on the (i) or (>) button next to the Wi-Fi network you are connected to, your device's IP is listed as "IP Address"
 	-	An example command for this would be: `./patchipsw iPhone4,1 192.168.1.88`
-	-	You can also type `skip` in place of the IP Address here if you don't need the baseband (Baseband isn't required to save blobs)
+
 -	After running the command, you may be asked `yes/no`, enter in `yes`.
 -	You will now be asked for a password, the default password is `alpine`, so type this in, as you type in the password, it will look like nothing is being typed in, but it actually is, don't worry, just press enter once you've typed `alpine` into the password box.
 -	The next stage will take a few minutes to grab a file off your device, and then stitch it into the IPSW, along with a custom FirmwareBundle.
