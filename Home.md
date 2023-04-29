@@ -18,7 +18,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 - cd into where the scripts are: 
 	- e.g.  on macOS: `cd ~/Downloads/A5-A6X-Blobs-Dumper-master/` 
 	- or on Windows: ``cd "/c/Users/`whoami`/Downloads/A5-A6X-Blobs-Dumper-master/"``
-- Now find the model of your device, connect device to computer, open iTunes, open the tab of your device, and click on the **Serial Number**, until **Model Identifier** or **Product Type** shows up, this is your device model
+- Now find the model of your device, connect device to computer, open iTunes/Finder, open the tab of your device, and click on the **Serial Number**, until **Model Identifier** or **Product Type** shows up, this is your device model
 - Also note down the iOS version your device is currently on for later
 3. **Downloading Files**
 - In terminal, run `./prepare <device model> <ios version>`
@@ -38,7 +38,7 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 	-	Again, replacing `<device IP>` with the one you got from your device
 -	You will be asked for a password again, the default one is `alpine`, remember nothing shows when you type the password but you are still typing it.
 -	After a few seconds, your device will reboot into kDFU mode, your screen will look completely black.
--	Plug your device into the computer, or re-plug if it's already connected, and wait until iTunes says that it detected a device in Recovery Mode. Now just completely ignore iTunes for the rest of this tutorial, don't touch anything in iTunes, what ever iTunes says, just ignore it.
+-	Plug your device into the computer, or re-plug if it's already connected, and wait until iTunes/Finder says that it detected a device in Recovery Mode. Now just completely ignore iTunes for the rest of this tutorial, don't touch anything in iTunes: what ever iTunes says, just ignore it.
 6. **Dumping the blobs:**
 -	First, set your System Date to the year 2012. This allows the blobs to be validated.
 -	Go back to your terminal window, and press Control + C on your keyboard.
