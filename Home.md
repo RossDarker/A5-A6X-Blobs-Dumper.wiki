@@ -40,11 +40,13 @@ Video: https://youtu.be/CpEwglZDheM (*mostly identical, few visual changes*)
 -	After a few seconds, your device will reboot into kDFU mode, your screen will look completely black.
 -	Plug your device into the computer, or re-plug if it's already connected, and wait until iTunes says that it detected a device in Recovery Mode. Now just completely ignore iTunes for the rest of this tutorial, don't touch anything in iTunes, what ever iTunes says, just ignore it.
 6. **Dumping the blobs:**
+-	First, set your System Date to the year 2012. This allows the blobs to be validated.
 -	Go back to your terminal window, and press Control + C on your keyboard.
 -	Now run `./dumpblobs <device model> <ios version>`
 	-	Where device model is your device's model that you got at the start, and iOS version is the version of iOS your device is currently running, for example, if I had an iPhone 4S running iOS 8.4.1, and I wanted to dump the blobs for it, I'd type: `./dumpblobs iPhone4,1 8.4.1`
 -	When asked, unplug your device then plug it back in to the computer! This is a very important step, the process will then continue in 16 seconds. The backlight of the device should now be on.
 -	A few moments later, your Blobs will be saved onto your Desktop (~/Desktop)
+-	You can now set your System Time back.
 -	Don’t lose this file, email it to yourself, upload it to cloud services, burn it to a CD, back it up. Never lose it!
 
 
